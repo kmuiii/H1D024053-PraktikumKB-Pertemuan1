@@ -5,6 +5,7 @@ from questions import soal_quiz # import soal_quiz dari file questions.py
 random.shuffle(soal_quiz) # ngacak urutan soal
 skor = 0    # variabel buat nyimpen skor akhir
 
+print("\nJAWAB SOAL DI BAWAH INI!")
 for i in soal_quiz:
     print("\n" + i["pertanyaan"])   # show pertanyaan
 
